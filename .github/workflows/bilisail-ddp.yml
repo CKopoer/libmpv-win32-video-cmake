@@ -1,7 +1,7 @@
 name: BiliSail Windows DD+ SDK
 on:
   push:
-    branches: [codex/windows-ddp-passthrough]
+    branches: [codex/windows-ddp-passthrough, codex/windows-ffmpeg-9.1-seek]
   workflow_dispatch:
 
 permissions:

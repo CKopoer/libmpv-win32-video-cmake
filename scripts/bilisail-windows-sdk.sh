@@ -11,7 +11,7 @@ checkout_source() {
     git -C "$1" checkout --detach FETCH_HEAD
     git -C "$1" rev-parse HEAD > "sdk/provenance/$1.commit"
 }
-checkout_source ffmpeg https://github.com/FFmpeg/FFmpeg.git dd86debdbcec9ec057304c845859771bd6a10c8c
+checkout_source ffmpeg https://github.com/FFmpeg/FFmpeg.git 74e4393595cf2b5857f0da925c4e0dd74ea306e5
 checkout_source mpv https://github.com/mpv-player/mpv.git 1eb941fdb974fe25dc0ac68a33652c145ff41f9d
 git -C ffmpeg apply "$recipe"/packages/ffmpeg-*.patch
 git -C mpv apply "$recipe"/packages/mpv-*.patch
